@@ -1,7 +1,44 @@
 node_modules/
 dist/
 .env
-.env.local
+.env.*
+!.env.example
 .vercel/
 *.log
 .DS_Store
+
+# --- added 26 Oct 2026 backup pass ---
+# build / deps
+node_modules/
+.next/
+dist/
+release/
+out/
+.vercel/
+.turbo/
+.cache/
+*.log
+*.tsbuildinfo
+# secrets - never in git (backed up in the encrypted archive instead)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*keypair*.json
+*wallet*.json
+*wallets*.json
+.*wallet*.json
+id.json
+secrets.json
+pc-secret.txt
+keys/
+# bulky local data
+*.mp4
+*.mov
+*.zip
+*.7z
+*.exe
+*.dmg
+*.AppImage
+*.blockmap
